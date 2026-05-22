@@ -62,6 +62,20 @@ npm run build
 npm start
 ```
 
+## Git
+
+Repository initialized on branch `main`. Excluded from version control: `node_modules/`, `.next/`, and local `.env*` files (except `.env.example`).
+
+### Push to GitHub
+
+1. Create a new empty repository on GitHub (do not add a README if this repo already has one).
+2. Run:
+
+```bash
+git remote add origin https://github.com/YOUR_USERNAME/inventra.git
+git push -u origin main
+```
+
 ## Project structure
 
 ```
